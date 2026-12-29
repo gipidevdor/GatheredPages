@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Gathered Pages is a self-hosted discussion forum built with Perl, Mojolicious and PostgreSQL.">
+    <meta name="theme-color" content="#faf8f3" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#1e1d19" media="(prefers-color-scheme: dark)">
+    <meta property="og:title" content="Gathered Pages">
+    <meta property="og:description" content="A self-hosted discussion forum for your community.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="https://github.com/gipidevdor/GatheredPages/raw/main/assets/img/gpforum-social.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="The project title beside ivory pages opening from a terracotta cover.">
+    <title>Gathered Pages · A self-hosted discussion forum</title>
+    <link rel="icon" href="assets/img/gpforum-mark.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+    <link rel="manifest" href="site.webmanifest">
+    <link rel="stylesheet" href="assets/css/site.css">
+  </head>
+  <body id="top">
+    <a class="skip" href="#main">Skip to content</a>
+    <header data-header>
+      <nav aria-label="Project">
+        <a class="brand" href="#top" aria-label="Gathered Pages home">
+          <img src="assets/img/gpforum-mark.svg" width="32" height="32" alt="">
+          <span>Gathered Pages</span>
+        </a>
+        <a href="#platform">Features</a>
+        <a href="#architecture">Architecture</a>
+        <a href="https://github.com/gipidevdor/GatheredPages/blob/main/docs/README.md">Docs</a>
+        <a href="https://github.com/gipidevdor/GatheredPages">GitHub <span aria-hidden="true">↗</span></a>
+      </nav>
+    </header>
+
+    <main id="main">
+      <section class="cover" aria-labelledby="name">
+        <div class="intro">
+          <h1 id="name">Gathered <em>Pages</em></h1>
+          <p>A self-hosted forum for conversations you can return to.</p>
+          <div class="actions">
+            <a class="primary" href="https://github.com/gipidevdor/GatheredPages#quick-start">Quick start <span aria-hidden="true">→</span></a>
+            <a href="#platform">Explore features</a>
+          </div>
+        </div>
+        <img class="paper" src="assets/img/gathered-pages.webp" width="1536" height="1024" fetchpriority="high"
+             alt="Cream pages fan out from a single terracotta cover.">
+      </section>
+
+      <section class="chapter" id="platform" aria-labelledby="discussion">
+        <h2 id="discussion">Conversations</h2>
+        <div>
+          <p>Save a draft, quote a few lines from a reply and pick up a thread where you left off. Search the full text of older posts or keep a collection of bookmarks.</p>
+          <a href="https://github.com/gipidevdor/GatheredPages#what-it-does">Explore the forum features</a>
+        </div>
+      </section>
+      <section class="chapter" id="governance">
+        <h2>Moderation</h2>
+        <div>
+          <p>Give each moderator a part of the forum to look after. Review reports, reverse decisions and check the audit log to see who took each action.</p>
+          <a href="https://github.com/gipidevdor/GatheredPages/blob/main/docs/architecture/moderation-workflow.md">How moderation works</a>
+        </div>
+      </section>
+      <section class="chapter" id="architecture">
+        <h2>Architecture</h2>
+        <div>
+          <p>A single Perl application renders pages with Mojolicious. PostgreSQL stores posts and powers search. Workers deliver notifications after each write commits.</p>
+          <a href="https://github.com/gipidevdor/GatheredPages/blob/main/ARCHITECTURE.md">Read the architecture guide</a>
+        </div>
+      </section>
+      <section class="chapter" id="roadmap">
+        <h2>Release status</h2>
+        <div>
+          <p>Gathered Pages is in development. Try it locally, then check the staging requirements for TLS, mail delivery and performance before a wider rollout.</p>
+          <a href="https://github.com/gipidevdor/GatheredPages/blob/main/ROADMAP.md">See the roadmap</a>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <span>Gathered Pages</span>
+      <a href="https://github.com/gipidevdor/GatheredPages/blob/main/LICENSE">BSD-3-Clause</a>
+      <a href="https://github.com/gipidevdor/GatheredPages/blob/main/CONTRIBUTING.md">Contribute</a>
+      <a href="https://github.com/gipidevdor/GatheredPages/blob/main/SECURITY.md">Security</a>
+    </footer>
+    <script src="assets/js/site.js"></script>
+  </body>
+</html>

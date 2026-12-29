@@ -1,0 +1,11 @@
+.DS_Store
+/.vscode/perl-lang/
+/.carton/
+/local/
+/local.rebuild.*/
+/local.incomplete.*/
+/cover_db/
+/artifacts/
+nytprof.out*
+/var/
+__pycache__/
